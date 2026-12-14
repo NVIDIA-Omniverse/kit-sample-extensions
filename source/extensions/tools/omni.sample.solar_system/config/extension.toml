@@ -1,0 +1,20 @@
+[package]
+title = "Solar System Lab"
+description = "Build, play, and export a procedural OpenUSD solar system."
+version = "1.0.0"
+category = "Examples"
+keywords = ["sample", "solar system", "USD", "animation"]
+readme = "docs/README.md"
+
+[dependencies]
+"omni.ui" = {}
+"omni.usd" = {}
+"omni.timeline" = {}
+"omni.kit.menu.utils" = {}
+"omni.kit.viewport.utility" = {}
+
+[[python.module]]
+name = "omni.sample.solar_system"
+
+[[test]]
+timeout = 120

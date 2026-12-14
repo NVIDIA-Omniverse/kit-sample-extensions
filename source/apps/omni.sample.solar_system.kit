@@ -1,0 +1,33 @@
+[package]
+title = "Solar System Lab"
+description = "An interactive procedural OpenUSD solar system built with Kit."
+version = "1.0.0"
+keywords = ["app", "sample"]
+
+[dependencies]
+"omni.kit.mainwindow" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.manipulator.camera" = {}
+"omni.kit.viewport.menubar.camera" = {}
+"omni.kit.menu.file" = {}
+"omni.kit.window.stage" = {}
+"omni.sample.solar_system" = {}
+
+[settings]
+app.window.title = "Solar System Lab"
+app.window.width = 1440
+app.window.height = 900
+app.content.emptyStageOnStart = false
+app.viewport.defaults.fillViewport = true
+app.viewport.defaults.guide.grid.visible = false
+app.runLoops.main.rateLimitEnabled = true
+app.runLoops.main.rateLimitFrequency = 60
+exts."omni.sample.solar_system".autoBuild = true
+
+[settings.app.exts]
+folders.'++' = [
+    "${app}/../extensions/tools",
+    "${app}/../exts",
+    "${app}/../extscache",
+]

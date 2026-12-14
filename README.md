@@ -29,14 +29,21 @@ Extensions are grouped by domain under [`source/extensions`](source/extensions):
 
 See [Compatibility](#compatibility) for Kit-version and dependency guidance.
 
-This release ships extensions. The generated manifest under
+This release primarily ships extensions. The generated manifest under
 [`source/apps`](source/apps) locks and precaches extension dependencies for the
-build tools; it is not an example application.
+build tools. The separate
+[`omni.sample.solar_system.kit`](source/apps/omni.sample.solar_system.kit) is a
+launchable sample app; see the Solar System Lab instructions below.
 
 Each extension directory is named for its extension identifier. Its
 `config/extension.toml` declares dependencies, Python modules or native plugins,
 and package metadata. Consult its `docs` directory, where provided, for
 extension-specific usage and settings.
+
+For a self-contained scene-authoring example, try
+[Solar System Lab](source/extensions/tools/omni.sample.solar_system/docs/README.md):
+build eight animated planets, adjust their scale and orbit speed, and export the
+scene as OpenUSD. Its scene generator also runs without Kit using `pxr`.
 
 ## Getting started
 
